@@ -1,8 +1,10 @@
 # TensorFlow.js
 
-Ce projet vise à fournir:
+Ce projet vise à fournir
 - une Documentation technique [(lien relatif)](DOCTECHNIQUE.md)
 - une Documentation non technique [(lien relatif)](DOCNONTECHNIQUE.md)
+
+Etablis sur la base d'experimentations avec la librairie TensorFlow.js
 
 # Experimentations
 
