@@ -1,0 +1,16 @@
+site_original = https://magenta.tensorflow.org/demos/performance_rnn/index.html#3|2,0,1,0,1,1,0,1,0,1,0,1|1,1,1,1,1,1,1,1,1,1,1,1|1,1,1,1,1,1,1,1,1,1,1,1|false 
+
+Ian Simon and Sageev Oore. "Performance RNN: Generating Music with Expressive
+Timing and Dynamics." Magenta Blog, 2017.
+https://magenta.withgoogle.com/performance-rnn
+
+@misc{performance-rnn-2017,
+    author = {Ian Simon and Sageev Oore},
+    title = {
+        Performance RNN: Generating Music with Expressive Timing and Dynamics
+    },
+    journal = {Magenta Blog},
+    type = {Blog},
+    year = {2017},
+    howpublished = {\url{https://magenta.withgoogle.com/performance-rnn}}
+}
